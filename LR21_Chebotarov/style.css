@@ -1,0 +1,205 @@
+/* Зовнішня таблиця стилів: правила, однакові для всіх сторінок сайту */
+
+/* Фон (підкладинка) сторінки та основний шрифт */
+body {
+    background-color: aquamarine;
+    font-family: Verdana, sans-serif;
+    font-size: medium;
+    color: black;
+    margin: 10px;
+}
+
+/* Усі сторінки мають однакову ширину і розташовані по центру */
+.page {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Шапка сторінки */
+.header {
+    background-color: aqua;
+    border-width: 4px;
+    border-color: blue;
+    border-style: double;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Меню навігації */
+.menu {
+    background-color: white;
+    border-width: 2px;
+    border-color: blue;
+    border-style: solid;
+    padding: 8px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Назва поточної сторінки в меню */
+.current {
+    color: red;
+    font-weight: bold;
+}
+
+/* Основний смисловий блок */
+.block {
+    background-color: white;
+    border-width: 2px;
+    border-color: blue;
+    border-style: solid;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Підвал сторінки */
+.footer {
+    background-color: aqua;
+    border-width: 2px;
+    border-color: blue;
+    border-style: solid;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Заголовки (групування селекторів) */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+h1 {
+    color: blue;
+    font-size: xx-large;
+    font-variant: small-caps;
+    text-align: center;
+    margin: 0;
+}
+h2 {
+    color: red;
+    font-size: x-large;
+}
+h3 {
+    color: blue;
+    font-size: large;
+}
+
+/* Абзаци */
+p {
+    text-indent: 2em;
+}
+.caption {
+    text-indent: 0;
+    text-align: center;
+    font-weight: bold;
+}
+.top {
+    text-indent: 0;
+    text-align: right;
+}
+
+/* Посилання */
+a {
+    color: blue;
+}
+a:visited {
+    color: green;
+}
+
+/* Виділення частини тексту тегом SPAN */
+.name {
+    color: blue;
+    font-style: italic;
+}
+
+/* Списки: нестандартні маркери-малюнки */
+ul {
+    list-style-image: url(images/bullet_red.png);
+    list-style-position: inside;
+}
+ol {
+    list-style-image: url(images/bullet_blue.png);
+    list-style-position: inside;
+}
+
+/* Таблиці */
+.data {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.data th, .data td {
+    border-width: 1px;
+    border-color: blue;
+    border-style: solid;
+    padding: 5px;
+}
+.data th {
+    background-color: aquamarine;
+}
+.data .title {
+    background-color: aqua;
+    color: red;
+}
+
+/* Скасування обтікання плаваючих елементів */
+.clear {
+    clear: both;
+}
+
+/* Підвал: авторська мітка, телефон, соцмережі */
+.footer p {
+    text-indent: 0;
+    margin: 4px;
+}
+
+/* Абзац у формі без відступу */
+.field {
+    text-indent: 0;
+}
+
+/* Форма: групування елементів, рамки */
+fieldset {
+    border-width: 2px;
+    border-color: blue;
+    border-style: solid;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+legend {
+    color: red;
+    font-weight: bold;
+}
+
+/* Інформер: календар */
+.calendar {
+    width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border-width: 2px;
+    border-color: blue;
+    border-style: solid;
+}
+.calendar td {
+    text-align: center;
+    border-width: 1px;
+    border-color: blue;
+    border-style: solid;
+    padding: 4px;
+}
+.calendar .date {
+    font-size: xx-large;
+    color: red;
+}
+
+/* Анімація: зміна картинок */
+.slidebox {
+    height: 340px;
+    text-align: center;
+}
+.slide {
+    height: 320px;
+    border-width: 10px;
+    border-color: blue;
+    border-style: double;
+}

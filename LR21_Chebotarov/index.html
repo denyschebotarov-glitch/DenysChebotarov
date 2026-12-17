@@ -1,0 +1,105 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=utf-8">
+<TITLE>Мій сайт</TITLE>
+<!-- Підключення зовнішнього стилю -->
+<LINK rel="stylesheet" href="style.css">
+<!-- Внутрішні стилі (тільки для цієї сторінки) -->
+<STYLE>
+/* Фото обтікається текстом */
+.photo {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-width: 4px;
+    border-color: blue;
+    border-style: double;
+}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV class="page">
+<A NAME="top"></A>
+<DIV class="header">
+<H1>Ласкаво просимо до мого сайту!</H1>
+</DIV>
+<DIV class="menu">
+<SPAN class="current">Головна</SPAN> | <A HREF="reasons.html">Чому я вступив до ХНУ ім. В.Н. Каразіна</A> | <A HREF="study.html">Моє навчання</A> | <A HREF="hobbies.html">Мої захоплення</A>
+</DIV>
+<DIV class="block">
+<IMG class="photo" SRC="images/me.jpg" ALT="Моє фото">
+<P class="caption">Це я власною персоною - <SPAN class="name">Чеботарьов Денис Сергійович</SPAN></P>
+<P>Навчаюсь на 1 курсі економічного факультету Харківського національного університету імені В.Н. Каразіна. Мені 17 років.</P>
+<P>Я хочу трохи розповісти Вам про себе, своє навчання в університеті і мої захоплення. А ще про те, чому я вступив до ХНУ імені В.Н. Каразіна.</P>
+<UL>
+<LI><A HREF="reasons.html">Чому я вступив до ХНУ ім. В.Н. Каразіна</A></LI>
+<LI><A HREF="study.html">Моє навчання</A></LI>
+<LI><A HREF="hobbies.html">Мої захоплення</A></LI>
+</UL>
+<P class="top"><I>Заходьте ще. Завжди Вам радий!</I></P>
+<DIV class="clear"></DIV>
+</DIV>
+<DIV class="block">
+<H3>Сьогодні:</H3>
+<SCRIPT language="JavaScript">
+// Інформер: сьогоднішня дата (об'єкт Date)
+var calendar = new Date();
+var day = calendar.getDay();
+var month = calendar.getMonth();
+var days = ["Неділя","Понеділок","Вівторок","Середа","Четвер","П'ятниця","Субота"];
+var months = ["Січень","Лютий","Березень","Квітень","Травень","Червень","Липень","Серпень","Вересень","Жовтень","Листопад","Грудень"];
+document.write("<TABLE class='calendar' cellspacing='0'>");
+document.write("<TR><TD>" + days[day] + "</TD></TR>");
+document.write("<TR><TD>" + months[month] + "</TD></TR>");
+document.write("<TR><TD class='date'>" + calendar.getDate() + "</TD></TR>");
+document.write("<TR><TD>" + calendar.getFullYear() + "</TD></TR>");
+document.write("</TABLE>");
+</SCRIPT>
+</DIV>
+<DIV class="block">
+<H2>Залишити відгук про сайт</H2>
+<FORM name="feedback" action="#" method="post" onsubmit="return thanks()">
+<FIELDSET>
+<LEGEND>Відгук про сайт</LEGEND>
+<P class="field"><LABEL for="T1">Ваше ім'я: </LABEL>
+<INPUT type="text" name="username" size="25" maxlength="50" id="T1" placeholder="Введіть ім'я"></P>
+<P class="field">Оцінка сайту:
+<LABEL><INPUT type="radio" name="rating" value="excellent" CHECKED> Відмінно</LABEL>
+<LABEL><INPUT type="radio" name="rating" value="good"> Добре</LABEL>
+<LABEL><INPUT type="radio" name="rating" value="satisfactory"> Задовільно</LABEL></P>
+<P class="field">Що вам сподобалось:
+<LABEL><INPUT type="checkbox" name="liked1" value="design" CHECKED> Дизайн</LABEL>
+<LABEL><INPUT type="checkbox" name="liked2" value="texts"> Тексти</LABEL>
+<LABEL><INPUT type="checkbox" name="liked3" value="photos"> Фотографії</LABEL></P>
+<P class="field"><LABEL for="S1">Яка сторінка сподобалась найбільше: </LABEL>
+<SELECT name="page" size="1" id="S1">
+<OPTION value="index" SELECTED>Головна</OPTION>
+<OPTION value="reasons">Чому я вступив до ХНУ ім. В.Н. Каразіна</OPTION>
+<OPTION value="study">Моє навчання</OPTION>
+<OPTION value="hobbies">Мої захоплення</OPTION>
+</SELECT></P>
+<P class="field"><LABEL for="A1">Ваш відгук:</LABEL><BR>
+<TEXTAREA name="comment" cols="50" rows="5" wrap="virtual" id="A1"></TEXTAREA></P>
+<P class="field"><INPUT type="submit" name="send" value="Надіслати">
+<INPUT type="reset" name="clear" value="Очистити"></P>
+</FIELDSET>
+</FORM>
+<P class="top"><A HREF="#top">Вгору</A></P>
+</DIV>
+<DIV class="footer">
+<P><A HREF="index.html">Перехід на головну сторінку</A></P>
+<P>&copy; Чеботарьов Денис Сергійович</P>
+<P>Телефон: +380 96 482 54 28</P>
+<P>Telegram: <A HREF="https://t.me/Denis1608">https://t.me/Denis1608</A></P>
+</DIV>
+</DIV>
+<SCRIPT language="JavaScript">
+// Реакція на відправку форми
+function thanks() {
+    alert("Дякуємо за відгук!");
+    return false;
+}
+</SCRIPT>
+</BODY>
+</HTML>
